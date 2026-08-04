@@ -2,7 +2,7 @@
 
 > Personal portfolio website to showcase data dashboard projects. Built with plain HTML, CSS, and vanilla JavaScript — no framework, no build step.
 
-🌿 **Live demo:** _(tambahkan URL Vercel-mu di sini)_
+🌿 **Live demo:** https://luqmansyah.me/web_viz_data/
 
 ---
 
@@ -45,21 +45,4 @@ website-pribadi/
 
 ## 🚀 Deployment
 
-### Vercel (recommended)
-- **Drag & drop** the `website-pribadi` folder onto [vercel.com/new](https://vercel.com/new), or
-- Use the CLI:
-  ```bash
-  cd website-pribadi
-  vercel
-  vercel --prod
-  ```
-Vercel auto-detects it as a static site — zero configuration.
-
-### GitHub Pages (alternative)
-Push the folder to a GitHub repo, then enable **Settings → Pages** using the `main` branch at `/ (root)`.
-
-> All asset and CSS paths are relative, so it works on both Vercel and GitHub Pages project pages.
-
-## 📄 License
-
-Free to use, modify, and redistribute. Attribution appreciated but not required.
+### GitHub Pages
