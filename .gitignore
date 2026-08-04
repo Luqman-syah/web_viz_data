@@ -1,0 +1,9 @@
+# Sistem macOS/Windows
+.DS_Store
+Thumbs.db
+
+# Log
+*.log
+
+# Editor
+.vscode/
