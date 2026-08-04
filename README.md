@@ -2,7 +2,7 @@
 
 > Personal portfolio website to showcase data dashboard projects. Built with plain HTML, CSS, and vanilla JavaScript — no framework, no build step.
 
-🌿 **Live demo:** https://luqmansyah.me/web_viz_data/
+🌿 **Live demo:** [Klik disini](https://luqmansyah.me/web_viz_data/)
 
 ---
 
